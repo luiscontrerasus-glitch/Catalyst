@@ -14,7 +14,7 @@ The current deadline is **November 29, 2026, 11:59 PM EST**, per the [organizer'
 
 ## Video
 
-Local export: `C:\Users\luisc\Downloads\Catalyst-Demo-Final.mp4`. Matching `.srt` and `-transcript.txt` files are in the same folder. Ignored `.runtime/submission-artifacts/` preserves the edit manifest, production captures, captions, render inputs and verification evidence. `.runtime/build-final-demo.py` is the editing/render source; it is not required to run Catalyst.
+Local export: `Catalyst-Demo-Final.mp4`. Matching `.srt` and `-transcript.txt` files are in the same folder. Ignored `.runtime/submission-artifacts/` preserves the edit manifest, production captures, captions, render inputs and verification evidence. `.runtime/build-final-demo.py` is the editing/render source; it is not required to run Catalyst.
 
 Verified export: **3:42.033, 1920Ã—1080, 30 FPS H.264/AAC**, 11,217,345 bytes. All 6,661 frames decoded successfully. Full local browser playback completed with `ended`, no player error, and audio unmuted. Signed-out YouTube playback was observed in an independent Brave Private Window, progressing to 2:48 of 3:42 without requiring login. Visibility is **Unlisted**. Reviewed **English (United States)** captions are published and captions are also burned into the export.
 
